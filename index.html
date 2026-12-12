@@ -23,7 +23,7 @@
   "name": "Ark Linux",
   "applicationCategory": "OperatingSystem",
   "operatingSystem": "Linux",
-  "softwareVersion": "0.3.6",
+  "softwareVersion": "0.3.7",
   "description": "A free, lightweight Linux distribution based on CachyOS, with KDE Plasma, Hyprland, XFCE and Cinnamon editions.",
   "url": "https://abshar1976.github.io/",
   "downloadUrl": "https://github.com/abshar1976/ark-linux/releases/latest",
@@ -200,10 +200,10 @@
       <h1>Ark Linux.<br><span>Small. Fast. Yours.</span></h1>
       <p class="lead">A lightweight Linux distribution built on CachyOS, in four desktop editions: KDE Plasma, Hyprland, XFCE and Cinnamon. One installer with dual-boot support, and its own look.</p>
       <div class="btns">
-        <a class="btn primary" href="#download">Download 0.3.6</a>
+        <a class="btn primary" href="#download">Download 0.3.7</a>
         <a class="btn ghost" href="#screenshots">See it</a>
       </div>
-      <p class="meta">Version 0.3.6 · 64-bit · rolling release · made by Syed Rayyan ul Haque</p>
+      <p class="meta">Version 0.3.7 · 64-bit · rolling release · made by Syed Rayyan ul Haque</p>
     </div>
   </div>
 
@@ -212,10 +212,10 @@
       <h2>A mini CachyOS</h2>
       <p class="sub">Ark keeps what makes CachyOS quick and leaves out most of the rest, so you start from a clean, small desktop and add what you need.</p>
       <div class="grid">
-        <div class="card"><h3>CachyOS underneath</h3><p>The CachyOS kernel, repositories and system tweaks. On CPUs that support x86-64-v3 the optimised package repositories are enabled automatically.</p></div>
+        <div class="card"><h3>CachyOS underneath</h3><p>The CachyOS kernel, repositories and system tweaks. On CPUs that support x86-64-v3, the installer switches the new system to CachyOS's optimised packages when you are online, and updates keep it on them.</p></div>
         <div class="card"><h3>Four desktops</h3><p>KDE Plasma, Hyprland, XFCE or Cinnamon, one ISO each. Every edition is a small install with a file manager, terminal, text editor and Firefox, and no bundled office suite.</p></div>
         <div class="card"><h3>Installer with dual-boot</h3><p>Install next to Windows or another Linux, replace one partition, use the whole disk, or partition by hand. No internet needed, and the boot menu lists every system.</p></div>
-        <div class="card"><h3>Three themes on KDE</h3><p>Ark Mocha, a soft dark pastel look; Ark Dock, with a top bar and a floating dock; and Ark Shirayuki, a white snow-and-ice look. Switch in System Settings.</p></div>
+        <div class="card"><h3>Nine themes on KDE</h3><p>Ark Nord by default, six more colour themes from Mocha Coffee to Cyberpunk, plus Ark Mocha, Ark Dock with a floating dock, and the white Ark Shirayuki. Switch in System Settings &gt; Global Theme.</p></div>
         <div class="card"><h3>Chaotic-AUR ready</h3><p>The Chaotic-AUR repository is enabled out of the box, so prebuilt AUR packages install with plain <code>pacman</code>.</p></div>
         <div class="card"><h3>Ark Update</h3><p>Updates come straight from the CachyOS and Arch repositories. The Ark Update app installs them in one click and lets you know when new ones are waiting. <code>sudo pacman -Syu</code> works too.</p></div>
         <div class="card"><h3>Its own feel on every desktop</h3><p>See-through panels and docks, and different window animations on each edition: gliding and wobbly windows on KDE, slide-up windows on XFCE, fly-in windows on Cinnamon, bouncy pop-ins on Hyprland.</p></div>
@@ -227,7 +227,7 @@
   <section id="themes">
     <div class="wrap">
       <h2>Six new KDE themes</h2>
-      <p class="sub">Coming in the next KDE Plasma release. Each is a full Global Theme with its own colours, folder colours, cursor, terminal colours and boot menu, plus two original 4K wallpapers. Pick one in System Settings &gt; Global Theme.</p>
+      <p class="sub">New in 0.3.7. Each is a full Global Theme with its own colours, folder colours, cursor, terminal colours and boot menu, plus two original 4K wallpapers. Pick one in System Settings &gt; Global Theme.</p>
       <div class="themes">
         <article class="theme"><div class="pair"><img src="img/themes/ArkNordFjord.webp" width="1280" height="720" loading="lazy" alt="Fjord wallpaper: an aurora over icy mountains reflected in still water"><img src="img/themes/ArkNordDrift.webp" width="1280" height="720" loading="lazy" alt="Drift wallpaper: soft layered waves in icy blues"></div><div class="txt"><h3>Ark Nord <small>New default</small></h3><p>Icy blues and soft greys. Also used for the login screen and boot menu.</p><div class="sw"><i style="background:#2e3440"></i><i style="background:#88c0d0"></i><i style="background:#eceff4"></i></div></div></article>
         <article class="theme"><div class="pair"><img src="img/themes/ArkMochaCrema.webp" width="1280" height="720" loading="lazy" alt="Crema wallpaper: swirling layers of coffee brown and cream"><img src="img/themes/ArkMochaRoastHills.webp" width="1280" height="720" loading="lazy" alt="Roast Hills wallpaper: a low sun over terraced brown hills"></div><div class="txt"><h3>Ark Mocha Coffee</h3><p>Warm coffee browns and cream.</p><div class="sw"><i style="background:#241b17"></i><i style="background:#c8915a"></i><i style="background:#f0e4d3"></i></div></div></article>
@@ -244,7 +244,13 @@
       <h2>Screenshots</h2>
       <p class="sub">Taken from Ark Linux running in a virtual machine.</p>
       <div class="shots">
-        <figure><img src="img/theme-ark-mocha.webp" width="1280" height="800" loading="lazy" alt="KDE edition with the Aurora wallpaper, a top bar and a dock"><figcaption><b>Ark Mocha</b> — the default KDE look: Aurora wallpaper, top bar and dock</figcaption></figure>
+        <figure><img src="img/kde-nord.webp" width="1280" height="800" loading="lazy" alt="KDE edition with the Ark Nord theme: icy blue windows and a fjord wallpaper"><figcaption><b>Ark Nord</b> — the new default KDE look, new in 0.3.7</figcaption></figure>
+        <figure><img src="img/kde-mochacoffee.webp" width="1280" height="800" loading="lazy" alt="KDE edition with the Ark Mocha Coffee theme: brown and cream windows and folders"><figcaption><b>Ark Mocha Coffee</b> — coffee browns and cream, new in 0.3.7</figcaption></figure>
+        <figure><img src="img/kde-monochrome.webp" width="1280" height="800" loading="lazy" alt="KDE edition with the Ark Monochrome theme: grey windows and a moonlit mountain wallpaper"><figcaption><b>Ark Monochrome</b> — shades of grey, new in 0.3.7</figcaption></figure>
+        <figure><img src="img/kde-desertnight.webp" width="1280" height="800" loading="lazy" alt="KDE edition with the Ark Desert Night theme: night-blue windows, sand-gold folders and dunes"><figcaption><b>Ark Desert Night</b> — night blue and sand gold, new in 0.3.7</figcaption></figure>
+        <figure><img src="img/kde-amoled.webp" width="1280" height="800" loading="lazy" alt="KDE edition with the Ark AMOLED Black theme: pure black windows with teal folders"><figcaption><b>Ark AMOLED Black</b> — pure black for OLED screens, new in 0.3.7</figcaption></figure>
+        <figure><img src="img/kde-cyberpunk.webp" width="1280" height="800" loading="lazy" alt="KDE edition with the Ark Cyberpunk theme: black windows, pink folders and a neon city wallpaper"><figcaption><b>Ark Cyberpunk</b> — neon pink and cyan, new in 0.3.7</figcaption></figure>
+        <figure><img src="img/theme-ark-mocha.webp" width="1280" height="800" loading="lazy" alt="KDE edition with the Aurora wallpaper, a top bar and a dock"><figcaption><b>Ark Mocha</b> — Aurora wallpaper, top bar and dock</figcaption></figure>
         <figure><img src="img/theme-ark-dock.webp" width="1280" height="800" loading="lazy" alt="Ark Dock theme with a top bar and a floating dock"><figcaption><b>Ark Dock</b> — top bar and floating dock</figcaption></figure>
         <figure><img src="img/theme-ark-shirayuki.webp" width="1280" height="800" loading="lazy" alt="Ark Shirayuki white theme with a snow wallpaper"><figcaption><b>Ark Shirayuki</b> — the white theme</figcaption></figure>
         <figure><img src="img/edition-hyprland.webp" width="1280" height="800" loading="lazy" alt="Hyprland edition desktop with the island top bar and a translucent terminal"><figcaption><b>Hyprland edition</b> — island bar, Ark Mocha rice and the Ark fastfetch</figcaption></figure>
@@ -274,7 +280,7 @@
         <li><b>Run “Install Ark Linux”</b><span>Double-click the icon on the desktop. On the disk page, choose Install alongside to keep your current system, or Erase disk to use the whole disk.</span></li>
         <li><b>Restart</b><span>Remove the USB stick when the computer restarts. With more than one system installed, the boot menu lets you pick one.</span></li>
       </ol>
-      <p class="note"><b>Before you install:</b> Ark Linux 0.3.6 is an early release. Back up your data first, especially before installing next to another system, because resizing partitions always carries some risk. It has been tested in virtual machines; dual-boot was tested against a stand-in system, not a real Windows installation.</p>
+      <p class="note"><b>Before you install:</b> Ark Linux 0.3.7 is an early release. Back up your data first, especially before installing next to another system, because resizing partitions always carries some risk. It has been tested in virtual machines; dual-boot was tested against a stand-in system, not a real Windows installation.</p>
       <p class="note"><b>Install failed?</b> Boot the USB stick, open a terminal and run <code>ark-diskcheck</code>. It checks the disk's health without changing anything and tells you whether the disk is failing.</p>
     </div>
   </section>
@@ -282,35 +288,35 @@
   <section id="download" class="alt">
     <div class="wrap">
       <h2>Download</h2>
-      <p class="sub">Hyprland and Cinnamon: version 0.3.6, with new lock screens. KDE Plasma and XFCE: version 0.3.5. All 64-bit, UEFI or legacy BIOS. Each image is both a live system to try and the installer.</p>
+      <p class="sub">Version 0.3.7 for all four editions: six new KDE themes, and installs that start on CachyOS's optimised packages. All 64-bit, UEFI or legacy BIOS. Each image is both a live system to try and the installer.</p>
       <div class="editions">
         <div class="edition">
           <h3>KDE Plasma</h3>
-          <p>Wayland, three Ark themes, wobbly windows · 0.3.5 · 1.8 GiB</p>
-          <a class="btn primary" href="https://github.com/abshar1976/ark-linux/releases/download/v0.3.5/ark-kde-0.3.5-2026.12.12-x86_64.iso">Download</a>
+          <p>Wayland, nine Ark themes, wobbly windows · 0.3.7 · 1.9 GiB</p>
+          <a class="btn primary" href="https://github.com/abshar1976/ark-linux/releases/download/v0.3.7/ark-kde-0.3.7-2026.12.13-x86_64.iso">Download</a>
           <p class="small">SHA-256</p>
-          <span class="hash">cc2fdbd5ca25b3656dd24f7747922ba38529f25e48336f565281eb4be4c80e87</span>
+          <span class="hash">d8572cb0278504cc7fae575f55939e79060f8aef113e20ba0a0818bab5c1e389</span>
         </div>
         <div class="edition">
           <h3>Hyprland</h3>
-          <p>Tiling Wayland compositor, riced, with about 50 shortcuts and a new lock screen · 0.3.6 · 1.6 GiB</p>
-          <a class="btn primary" href="https://github.com/abshar1976/ark-linux/releases/download/v0.3.6/ark-hyprland-0.3.6-2026.12.12-x86_64.iso">Download</a>
+          <p>Tiling Wayland compositor, riced, with about 50 shortcuts and a new lock screen · 0.3.7 · 1.6 GiB</p>
+          <a class="btn primary" href="https://github.com/abshar1976/ark-linux/releases/download/v0.3.7/ark-hyprland-0.3.7-2026.12.13-x86_64.iso">Download</a>
           <p class="small">SHA-256</p>
-          <span class="hash">064101238383e6b137a2949aabf91add7fc6e447ae9090cef4a7e66d299fe1cf</span>
+          <span class="hash">2888c6d10b852b6ff202d073ce249f9d85a60521dd4425bdf80c1b8d843a56d6</span>
         </div>
         <div class="edition">
           <h3>XFCE</h3>
-          <p>Light classic desktop with a dock and slide animations · 0.3.5 · 1.6 GiB</p>
-          <a class="btn primary" href="https://github.com/abshar1976/ark-linux/releases/download/v0.3.5/ark-xfce-0.3.5-2026.12.12-x86_64.iso">Download</a>
+          <p>Light classic desktop with a dock and slide animations · 0.3.7 · 1.6 GiB</p>
+          <a class="btn primary" href="https://github.com/abshar1976/ark-linux/releases/download/v0.3.7/ark-xfce-0.3.7-2026.12.13-x86_64.iso">Download</a>
           <p class="small">SHA-256</p>
-          <span class="hash">4abadb8de308f5f222d42cbacec55a0a52dd5bcec4b39bfd0839a1485ec8420f</span>
+          <span class="hash">91821467c1263e398b466a0975bbca907552649f0339c93e4a0a65611bf48d69</span>
         </div>
         <div class="edition">
           <h3>Cinnamon</h3>
-          <p>Traditional desktop with pinned apps, fly-in animations and a Linux Mint style lock screen · 0.3.6 · 1.7 GiB</p>
-          <a class="btn primary" href="https://github.com/abshar1976/ark-linux/releases/download/v0.3.6/ark-cinnamon-0.3.6-2026.12.12-x86_64.iso">Download</a>
+          <p>Traditional desktop with pinned apps, fly-in animations and a Linux Mint style lock screen · 0.3.7 · 1.7 GiB</p>
+          <a class="btn primary" href="https://github.com/abshar1976/ark-linux/releases/download/v0.3.7/ark-cinnamon-0.3.7-2026.12.13-x86_64.iso">Download</a>
           <p class="small">SHA-256</p>
-          <span class="hash">0fee98141ffc288bb1b92006bd2cb1e007e5b57e04f0856868c831b8595e6ea2</span>
+          <span class="hash">7ec161570f28764ab1298e435c1f4a0b7a95df61c79cc0bc1e2ca8a54ec6a83f</span>
         </div>
       </div>
       <p class="note"><b>Download slow?</b> GitHub limits the speed of each connection, so a browser download can crawl at under 1 MB/s. A download manager that opens several connections is often 10 to 20 times faster. On Linux, install <code>aria2</code> and run <code>aria2c -x 16 -s 16</code> followed by the download link (right-click Download, copy link). On Windows, use a download manager such as Free Download Manager.</p>
