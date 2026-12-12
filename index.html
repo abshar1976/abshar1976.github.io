@@ -166,6 +166,16 @@
   .edition p { margin: 0; color: var(--muted); font-size: 15px; }
   .edition .btn { text-align: center; }
   .edition .small { margin: 6px 0 0; font-size: 13px; color: var(--muted); }
+  .themes { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
+  .theme { background: var(--base); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; min-width: 0; }
+  .theme .pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2px; background: var(--line); }
+  .theme .pair img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+  .theme .txt { padding: 14px 18px 18px; display: grid; gap: 4px; }
+  .theme h3 { margin: 0; font-size: 19px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .theme h3 small { font-size: 12px; font-weight: 600; color: #11111b; background: var(--teal); border-radius: 999px; padding: 2px 10px; }
+  .theme p { margin: 0; color: var(--muted); font-size: 15px; }
+  .theme .sw { display: flex; gap: 6px; margin-top: 8px; }
+  .theme .sw i { width: 22px; height: 22px; border-radius: 50%; border: 1px solid var(--line); }
 </style>
 </head>
 <body>
@@ -175,6 +185,7 @@
     <a class="brand" href="#top"><img src="img/logo.svg" alt="">Ark Linux</a>
     <nav>
       <a href="#features">Features</a>
+      <a href="#themes" class="opt">Themes</a>
       <a href="#screenshots" class="opt">Screenshots</a>
       <a href="#install" class="opt">Install</a>
       <a href="#download">Download</a>
@@ -209,6 +220,21 @@
         <div class="card"><h3>Ark Update</h3><p>Updates come straight from the CachyOS and Arch repositories. The Ark Update app installs them in one click and lets you know when new ones are waiting. <code>sudo pacman -Syu</code> works too.</p></div>
         <div class="card"><h3>Its own feel on every desktop</h3><p>See-through panels and docks, and different window animations on each edition: gliding and wobbly windows on KDE, slide-up windows on XFCE, fly-in windows on Cinnamon, bouncy pop-ins on Hyprland.</p></div>
         <div class="card"><h3>Task manager on Ctrl+Shift+Esc</h3><p>Press Ctrl+Shift+Esc on any edition to see what is using your CPU and memory: Mission Center on KDE, XFCE and Cinnamon, btop on Hyprland.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="themes">
+    <div class="wrap">
+      <h2>Six new KDE themes</h2>
+      <p class="sub">Coming in the next KDE Plasma release. Each is a full Global Theme with its own colours, folder colours, cursor, terminal colours and boot menu, plus two original 4K wallpapers. Pick one in System Settings &gt; Global Theme.</p>
+      <div class="themes">
+        <article class="theme"><div class="pair"><img src="img/themes/ArkNordFjord.webp" width="1280" height="720" loading="lazy" alt="Fjord wallpaper: an aurora over icy mountains reflected in still water"><img src="img/themes/ArkNordDrift.webp" width="1280" height="720" loading="lazy" alt="Drift wallpaper: soft layered waves in icy blues"></div><div class="txt"><h3>Ark Nord <small>New default</small></h3><p>Icy blues and soft greys. Also used for the login screen and boot menu.</p><div class="sw"><i style="background:#2e3440"></i><i style="background:#88c0d0"></i><i style="background:#eceff4"></i></div></div></article>
+        <article class="theme"><div class="pair"><img src="img/themes/ArkMochaCrema.webp" width="1280" height="720" loading="lazy" alt="Crema wallpaper: swirling layers of coffee brown and cream"><img src="img/themes/ArkMochaRoastHills.webp" width="1280" height="720" loading="lazy" alt="Roast Hills wallpaper: a low sun over terraced brown hills"></div><div class="txt"><h3>Ark Mocha Coffee</h3><p>Warm coffee browns and cream.</p><div class="sw"><i style="background:#241b17"></i><i style="background:#c8915a"></i><i style="background:#f0e4d3"></i></div></div></article>
+        <article class="theme"><div class="pair"><img src="img/themes/ArkMonochromeStrata.webp" width="1280" height="720" loading="lazy" alt="Strata wallpaper: a grey moon over layered mountain ridges and fog"><img src="img/themes/ArkMonochromeOrbit.webp" width="1280" height="720" loading="lazy" alt="Orbit wallpaper: a ringed planet in black and grey"></div><div class="txt"><h3>Ark Monochrome</h3><p>Black, white and greys only, down to the terminal colours.</p><div class="sw"><i style="background:#1c1c1c"></i><i style="background:#d6d6d6"></i><i style="background:#ececec"></i></div></div></article>
+        <article class="theme"><div class="pair"><img src="img/themes/ArkDesertNightDunes.webp" width="1280" height="720" loading="lazy" alt="Dunes wallpaper: sand-gold dunes under a night-blue sky"><img src="img/themes/ArkDesertNightMesa.webp" width="1280" height="720" loading="lazy" alt="Mesa wallpaper: the Milky Way and a crescent moon over desert mesas"></div><div class="txt"><h3>Ark Desert Night</h3><p>Sand-gold on night blue, Ark's signature look.</p><div class="sw"><i style="background:#121a2c"></i><i style="background:#d9b26f"></i><i style="background:#efe6d2"></i></div></div></article>
+        <article class="theme"><div class="pair"><img src="img/themes/ArkAmoledEclipse.webp" width="1280" height="720" loading="lazy" alt="Eclipse wallpaper: a thin teal corona around an eclipsed sun on pure black"><img src="img/themes/ArkAmoledHorizon.webp" width="1280" height="720" loading="lazy" alt="Horizon wallpaper: a sunrise along a planet's edge on pure black"></div><div class="txt"><h3>Ark AMOLED Black</h3><p>True black with one subtle teal accent. Easy on OLED screens.</p><div class="sw"><i style="background:#000000"></i><i style="background:#3e9c8f"></i><i style="background:#e6e6e6"></i></div></div></article>
+        <article class="theme"><div class="pair"><img src="img/themes/ArkCyberpunkSkyline.webp" width="1280" height="720" loading="lazy" alt="Skyline wallpaper: a rainy night city with pink and cyan neon signs"><img src="img/themes/ArkCyberpunkSynthGrid.webp" width="1280" height="720" loading="lazy" alt="Synth Grid wallpaper: a striped neon sun over a glowing wireframe grid"></div><div class="txt"><h3>Ark Cyberpunk</h3><p>Neon pink and cyan on black, with Kvantum-styled buttons and menus.</p><div class="sw"><i style="background:#0d0a14"></i><i style="background:#ff2e97"></i><i style="background:#00e5ff"></i></div></div></article>
       </div>
     </div>
   </section>
