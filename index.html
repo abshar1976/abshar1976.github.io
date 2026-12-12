@@ -23,7 +23,7 @@
   "name": "Ark Linux",
   "applicationCategory": "OperatingSystem",
   "operatingSystem": "Linux",
-  "softwareVersion": "0.3.5",
+  "softwareVersion": "0.3.6",
   "description": "A free, lightweight Linux distribution based on CachyOS, with KDE Plasma, Hyprland, XFCE and Cinnamon editions.",
   "url": "https://abshar1976.github.io/",
   "downloadUrl": "https://github.com/abshar1976/ark-linux/releases/latest",
@@ -189,10 +189,10 @@
       <h1>Ark Linux.<br><span>Small. Fast. Yours.</span></h1>
       <p class="lead">A lightweight Linux distribution built on CachyOS, in four desktop editions: KDE Plasma, Hyprland, XFCE and Cinnamon. One installer with dual-boot support, and its own look.</p>
       <div class="btns">
-        <a class="btn primary" href="#download">Download 0.3.5</a>
+        <a class="btn primary" href="#download">Download 0.3.6</a>
         <a class="btn ghost" href="#screenshots">See it</a>
       </div>
-      <p class="meta">Version 0.3.5 · 64-bit · rolling release · made by Syed Rayyan ul Haque</p>
+      <p class="meta">Version 0.3.6 · 64-bit · rolling release · made by Syed Rayyan ul Haque</p>
     </div>
   </div>
 
@@ -227,6 +227,8 @@
         <figure><img src="img/edition-cinnamon.webp" width="1280" height="800" loading="lazy" alt="Cinnamon edition with a bottom panel, a dock and fastfetch in the terminal"><figcaption><b>Cinnamon edition</b> — Aurora wallpaper and pinned apps</figcaption></figure>
         <figure><img src="img/taskmanager-mission-center.webp" width="1280" height="800" loading="lazy" alt="Mission Center task manager showing CPU usage on the XFCE edition"><figcaption><b>Task manager</b> — Ctrl+Shift+Esc opens Mission Center</figcaption></figure>
         <figure><img src="img/taskmanager-btop.webp" width="1280" height="800" loading="lazy" alt="btop task manager in a floating window on the Hyprland edition"><figcaption><b>Hyprland task manager</b> — btop on Ctrl+Shift+Esc</figcaption></figure>
+        <figure><img src="img/lock-hyprland.webp" width="1280" height="800" loading="lazy" alt="Hyprland lock screen with a blurred wallpaper, a teal and blue clock, an avatar and a password box"><figcaption><b>Hyprland lock screen</b> — new in 0.3.6</figcaption></figure>
+        <figure><img src="img/lock-cinnamon.webp" width="1280" height="800" loading="lazy" alt="Cinnamon lock screen with a clock, the date, an avatar and a password box"><figcaption><b>Cinnamon lock screen</b> — Linux Mint style, new in 0.3.6</figcaption></figure>
         <figure><img src="img/installer-alongside.webp" width="1280" height="800" loading="lazy" alt="The installer offering to install alongside an existing system"><figcaption><b>Installer</b> — install alongside another system</figcaption></figure>
         <figure><img src="img/installer-installing.webp" width="1280" height="800" loading="lazy" alt="The installer copying the system with a progress bar"><figcaption><b>Installing</b> — progress and slideshow</figcaption></figure>
         <figure><img src="img/boot-menu.webp" width="1280" height="800" loading="lazy" alt="Boot menu listing Ark Linux and Windows Boot Manager"><figcaption><b>Boot menu</b> — choose a system at startup</figcaption></figure>
@@ -246,7 +248,7 @@
         <li><b>Run “Install Ark Linux”</b><span>Double-click the icon on the desktop. On the disk page, choose Install alongside to keep your current system, or Erase disk to use the whole disk.</span></li>
         <li><b>Restart</b><span>Remove the USB stick when the computer restarts. With more than one system installed, the boot menu lets you pick one.</span></li>
       </ol>
-      <p class="note"><b>Before you install:</b> Ark Linux 0.3.5 is an early release. Back up your data first, especially before installing next to another system, because resizing partitions always carries some risk. It has been tested in virtual machines; dual-boot was tested against a stand-in system, not a real Windows installation.</p>
+      <p class="note"><b>Before you install:</b> Ark Linux 0.3.6 is an early release. Back up your data first, especially before installing next to another system, because resizing partitions always carries some risk. It has been tested in virtual machines; dual-boot was tested against a stand-in system, not a real Windows installation.</p>
       <p class="note"><b>Install failed?</b> Boot the USB stick, open a terminal and run <code>ark-diskcheck</code>. It checks the disk's health without changing anything and tells you whether the disk is failing.</p>
     </div>
   </section>
@@ -254,35 +256,35 @@
   <section id="download" class="alt">
     <div class="wrap">
       <h2>Download</h2>
-      <p class="sub">Version 0.3.5 (2026.12.12), 64-bit, UEFI or legacy BIOS. Each image is both a live system to try and the installer.</p>
+      <p class="sub">Hyprland and Cinnamon: version 0.3.6, with new lock screens. KDE Plasma and XFCE: version 0.3.5. All 64-bit, UEFI or legacy BIOS. Each image is both a live system to try and the installer.</p>
       <div class="editions">
         <div class="edition">
           <h3>KDE Plasma</h3>
-          <p>Wayland, three Ark themes, wobbly windows · 1.8 GiB</p>
+          <p>Wayland, three Ark themes, wobbly windows · 0.3.5 · 1.8 GiB</p>
           <a class="btn primary" href="https://github.com/abshar1976/ark-linux/releases/download/v0.3.5/ark-kde-0.3.5-2026.12.12-x86_64.iso">Download</a>
           <p class="small">SHA-256</p>
           <span class="hash">cc2fdbd5ca25b3656dd24f7747922ba38529f25e48336f565281eb4be4c80e87</span>
         </div>
         <div class="edition">
           <h3>Hyprland</h3>
-          <p>Tiling Wayland compositor, riced, with about 50 shortcuts · 1.6 GiB</p>
-          <a class="btn primary" href="https://github.com/abshar1976/ark-linux/releases/download/v0.3.5/ark-hyprland-0.3.5-2026.12.12-x86_64.iso">Download</a>
+          <p>Tiling Wayland compositor, riced, with about 50 shortcuts and a new lock screen · 0.3.6 · 1.6 GiB</p>
+          <a class="btn primary" href="https://github.com/abshar1976/ark-linux/releases/download/v0.3.6/ark-hyprland-0.3.6-2026.12.12-x86_64.iso">Download</a>
           <p class="small">SHA-256</p>
-          <span class="hash">c9285273641a86d773a64461c8d9b59c2f5b448658598990f45efaa8ba7348b5</span>
+          <span class="hash">064101238383e6b137a2949aabf91add7fc6e447ae9090cef4a7e66d299fe1cf</span>
         </div>
         <div class="edition">
           <h3>XFCE</h3>
-          <p>Light classic desktop with a dock and slide animations · 1.6 GiB</p>
+          <p>Light classic desktop with a dock and slide animations · 0.3.5 · 1.6 GiB</p>
           <a class="btn primary" href="https://github.com/abshar1976/ark-linux/releases/download/v0.3.5/ark-xfce-0.3.5-2026.12.12-x86_64.iso">Download</a>
           <p class="small">SHA-256</p>
           <span class="hash">4abadb8de308f5f222d42cbacec55a0a52dd5bcec4b39bfd0839a1485ec8420f</span>
         </div>
         <div class="edition">
           <h3>Cinnamon</h3>
-          <p>Traditional desktop with pinned apps and fly-in animations · 1.7 GiB</p>
-          <a class="btn primary" href="https://github.com/abshar1976/ark-linux/releases/download/v0.3.5/ark-cinnamon-0.3.5-2026.12.12-x86_64.iso">Download</a>
+          <p>Traditional desktop with pinned apps, fly-in animations and a Linux Mint style lock screen · 0.3.6 · 1.7 GiB</p>
+          <a class="btn primary" href="https://github.com/abshar1976/ark-linux/releases/download/v0.3.6/ark-cinnamon-0.3.6-2026.12.12-x86_64.iso">Download</a>
           <p class="small">SHA-256</p>
-          <span class="hash">68bb24d4ddddb7ab6927c1da5946e7cc46216d90e88a5c6a0cbb440f333c3fc3</span>
+          <span class="hash">0fee98141ffc288bb1b92006bd2cb1e007e5b57e04f0856868c831b8595e6ea2</span>
         </div>
       </div>
       <p class="note"><b>Download slow?</b> GitHub limits the speed of each connection, so a browser download can crawl at under 1 MB/s. A download manager that opens several connections is often 10 to 20 times faster. On Linux, install <code>aria2</code> and run <code>aria2c -x 16 -s 16</code> followed by the download link (right-click Download, copy link). On Windows, use a download manager such as Free Download Manager.</p>
