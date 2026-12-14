@@ -1,0 +1,3 @@
+# repo-add keeps the previous database as *.old: not for publishing
+repo/x86_64/*.old
+repo/x86_64/*.old.sig
