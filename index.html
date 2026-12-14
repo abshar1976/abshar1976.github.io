@@ -23,7 +23,7 @@
   "name": "Ark Linux",
   "applicationCategory": "OperatingSystem",
   "operatingSystem": "Linux",
-  "softwareVersion": "0.3.8",
+  "softwareVersion": "0.3.9",
   "description": "A free, lightweight Linux distribution based on CachyOS, with KDE Plasma, Hyprland, XFCE and Cinnamon editions.",
   "url": "https://abshar1976.github.io/",
   "downloadUrl": "https://github.com/abshar1976/ark-linux/releases/latest",
@@ -200,10 +200,10 @@
       <h1>Ark Linux.<br><span>Small. Fast. Yours.</span></h1>
       <p class="lead">A lightweight Linux distribution built on CachyOS, in four desktop editions: KDE Plasma, Hyprland, XFCE and Cinnamon. One installer with dual-boot support, and its own look.</p>
       <div class="btns">
-        <a class="btn primary" href="#download">Download 0.3.8</a>
+        <a class="btn primary" href="#download">Download 0.3.9</a>
         <a class="btn ghost" href="#screenshots">See it</a>
       </div>
-      <p class="meta">Version 0.3.8 · 64-bit · rolling release · made by Syed Rayyan ul Haque</p>
+      <p class="meta">Version 0.3.9 · 64-bit · rolling release · made by Syed Rayyan ul Haque</p>
     </div>
   </div>
 
@@ -217,7 +217,7 @@
         <div class="card"><h3>Installer with dual-boot</h3><p>Install next to Windows or another Linux, replace one partition, use the whole disk, or partition by hand. No internet needed, and the boot menu lists every system.</p></div>
         <div class="card"><h3>Nine themes on KDE</h3><p>Ark Nord by default, six more colour themes from Mocha Coffee to Cyberpunk, plus Ark Mocha, Ark Dock with a floating dock, and the white Ark Shirayuki. Switch in System Settings &gt; Global Theme.</p></div>
         <div class="card"><h3>Chaotic-AUR ready</h3><p>The Chaotic-AUR repository is enabled out of the box, so prebuilt AUR packages install with plain <code>pacman</code>.</p></div>
-        <div class="card"><h3>Ark Update</h3><p>Updates come straight from the CachyOS and Arch repositories. The Ark Update app installs them right away or on the next restart, before the desktop starts, and lets you know when new ones are waiting. <code>sudo pacman -Syu</code> works too.</p></div>
+        <div class="card"><h3>Ark Update</h3><p>Updates come straight from the CachyOS and Arch repositories. The Ark Update app installs them right away or on the next restart, before the desktop starts, and lets you know when new ones are waiting. Fixes to Ark's own tools and themes arrive the same way, signed, from the Ark Linux repository. <code>sudo pacman -Syu</code> works too.</p></div>
         <div class="card"><h3>Its own feel on every desktop</h3><p>See-through panels and docks, and different window animations on each edition: gliding and wobbly windows on KDE, slide-up windows on XFCE, fly-in windows on Cinnamon, bouncy pop-ins on Hyprland.</p></div>
         <div class="card"><h3>Task manager on Ctrl+Shift+Esc</h3><p>Press Ctrl+Shift+Esc on any edition to see what is using your CPU and memory: Mission Center on KDE, XFCE and Cinnamon, btop on Hyprland.</p></div>
       </div>
@@ -262,6 +262,7 @@
         <figure><img src="img/lock-hyprland.webp" width="1280" height="800" loading="lazy" alt="Hyprland lock screen with a blurred wallpaper, a teal and blue clock, an avatar and a password box"><figcaption><b>Hyprland lock screen</b> — new in 0.3.6</figcaption></figure>
         <figure><img src="img/login-hyprland.webp" width="1280" height="800" loading="lazy" alt="Hyprland login screen matching the lock screen: date, a teal and blue clock, the Ark avatar and a password box"><figcaption><b>Hyprland login screen</b> — matches the lock screen, new in 0.3.8</figcaption></figure>
         <figure><img src="img/ark-update.webp" width="1280" height="800" loading="lazy" alt="Ark Update in a terminal listing one update and asking whether to install it now or on the next restart"><figcaption><b>Ark Update</b> — install now or on the next restart, new in 0.3.8</figcaption></figure>
+        <figure><img src="img/kde-switcher.webp" width="1280" height="800" loading="lazy" alt="KDE top panel before and after: four flat desktop boxes and a folder network icon, then a row of dots with a teal pill and the wired network icon"><figcaption><b>KDE desktop switcher</b> — dots instead of boxes, and the right network icon, new in 0.3.9</figcaption></figure>
         <figure><img src="img/lock-cinnamon.webp" width="1280" height="800" loading="lazy" alt="Cinnamon lock screen with a clock, the date, an avatar and a password box"><figcaption><b>Cinnamon lock screen</b> — Linux Mint style, new in 0.3.6</figcaption></figure>
         <figure><img src="img/installer-alongside.webp" width="1280" height="800" loading="lazy" alt="The installer offering to install alongside an existing system"><figcaption><b>Installer</b> — install alongside another system</figcaption></figure>
         <figure><img src="img/installer-installing.webp" width="1280" height="800" loading="lazy" alt="The installer copying the system with a progress bar"><figcaption><b>Installing</b> — progress and slideshow</figcaption></figure>
@@ -282,7 +283,7 @@
         <li><b>Run “Install Ark Linux”</b><span>Double-click the icon on the desktop. On the disk page, choose Install alongside to keep your current system, or Erase disk to use the whole disk.</span></li>
         <li><b>Restart</b><span>Remove the USB stick when the computer restarts. With more than one system installed, the boot menu lets you pick one.</span></li>
       </ol>
-      <p class="note"><b>Before you install:</b> Ark Linux 0.3.8 is an early release. Back up your data first, especially before installing next to another system, because resizing partitions always carries some risk. It has been tested in virtual machines; dual-boot was tested against a stand-in system, not a real Windows installation.</p>
+      <p class="note"><b>Before you install:</b> Ark Linux 0.3.9 is an early release. Back up your data first, especially before installing next to another system, because resizing partitions always carries some risk. It has been tested in virtual machines; dual-boot was tested against a stand-in system, not a real Windows installation.</p>
       <p class="note"><b>Install failed?</b> Boot the USB stick, open a terminal and run <code>ark-diskcheck</code>. It checks the disk's health without changing anything and tells you whether the disk is failing.</p>
     </div>
   </section>
@@ -290,37 +291,38 @@
   <section id="download" class="alt">
     <div class="wrap">
       <h2>Download</h2>
-      <p class="sub">Version 0.3.8 for all four editions: Ark Update fixed and able to install updates on the next restart, and a new Hyprland login screen. All 64-bit, UEFI or legacy BIOS. Each image is both a live system to try and the installer.</p>
+      <p class="sub">Version 0.3.9 for all four editions: fixes to Ark's own tools now arrive as updates, and KDE gets a new desktop switcher and the right network icon. All 64-bit, UEFI or legacy BIOS. Each image is both a live system to try and the installer.</p>
       <div class="editions">
         <div class="edition">
           <h3>KDE Plasma</h3>
-          <p>Wayland, nine Ark themes, wobbly windows · 0.3.8 · 1.9 GiB</p>
-          <a class="btn primary" href="https://github.com/abshar1976/ark-linux/releases/download/v0.3.8/ark-kde-0.3.8-2026.12.14-x86_64.iso">Download</a>
+          <p>Wayland, nine Ark themes, wobbly windows · 0.3.9 · 1.9 GiB</p>
+          <a class="btn primary" href="https://github.com/abshar1976/ark-linux/releases/download/v0.3.9/ark-kde-0.3.9-2026.12.14-x86_64.iso">Download</a>
           <p class="small">SHA-256</p>
-          <span class="hash">d8572cb0278504cc7fae575f55939e79060f8aef113e20ba0a0818bab5c1e389</span>
+          <span class="hash">77f5eb0117a24959468042355a99b36500f678b798c1f812e6d58fdb900ef69f</span>
         </div>
         <div class="edition">
           <h3>Hyprland</h3>
-          <p>Tiling Wayland compositor, riced, with about 50 shortcuts and matching login and lock screens · 0.3.8 · 1.6 GiB</p>
-          <a class="btn primary" href="https://github.com/abshar1976/ark-linux/releases/download/v0.3.8/ark-hyprland-0.3.8-2026.12.14-x86_64.iso">Download</a>
+          <p>Tiling Wayland compositor, riced, with about 50 shortcuts and matching login and lock screens · 0.3.9 · 1.6 GiB</p>
+          <a class="btn primary" href="https://github.com/abshar1976/ark-linux/releases/download/v0.3.9/ark-hyprland-0.3.9-2026.12.14-x86_64.iso">Download</a>
           <p class="small">SHA-256</p>
-          <span class="hash">2888c6d10b852b6ff202d073ce249f9d85a60521dd4425bdf80c1b8d843a56d6</span>
+          <span class="hash">246af123355258d7dccd1e0454c9f9fbfa8d2bf324d936e403370c95964dc222</span>
         </div>
         <div class="edition">
           <h3>XFCE</h3>
-          <p>Light classic desktop with a dock and slide animations · 0.3.8 · 1.6 GiB</p>
-          <a class="btn primary" href="https://github.com/abshar1976/ark-linux/releases/download/v0.3.8/ark-xfce-0.3.8-2026.12.14-x86_64.iso">Download</a>
+          <p>Light classic desktop with a dock and slide animations · 0.3.9 · 1.6 GiB</p>
+          <a class="btn primary" href="https://github.com/abshar1976/ark-linux/releases/download/v0.3.9/ark-xfce-0.3.9-2026.12.14-x86_64.iso">Download</a>
           <p class="small">SHA-256</p>
-          <span class="hash">91821467c1263e398b466a0975bbca907552649f0339c93e4a0a65611bf48d69</span>
+          <span class="hash">367a28a59786db9e21516123218a97e5603ede7c7d9c57cefb5e017d2554265f</span>
         </div>
         <div class="edition">
           <h3>Cinnamon</h3>
-          <p>Traditional desktop with pinned apps, fly-in animations and a Linux Mint style lock screen · 0.3.8 · 1.7 GiB</p>
-          <a class="btn primary" href="https://github.com/abshar1976/ark-linux/releases/download/v0.3.8/ark-cinnamon-0.3.8-2026.12.14-x86_64.iso">Download</a>
+          <p>Traditional desktop with pinned apps, fly-in animations and a Linux Mint style lock screen · 0.3.9 · 1.7 GiB</p>
+          <a class="btn primary" href="https://github.com/abshar1976/ark-linux/releases/download/v0.3.9/ark-cinnamon-0.3.9-2026.12.14-x86_64.iso">Download</a>
           <p class="small">SHA-256</p>
-          <span class="hash">7ec161570f28764ab1298e435c1f4a0b7a95df61c79cc0bc1e2ca8a54ec6a83f</span>
+          <span class="hash">da97bbf05a4de7c77920752e69a61808e16c8552c191200c4af9a8bbf2169ae6</span>
         </div>
       </div>
+      <p class="note"><b>Installed an earlier version?</b> Run <code>sudo bash -c "$(curl -fsSL https://abshar1976.github.io/repo/setup.sh)"</code> once in a terminal. It adds the Ark Linux signing key and repository, installs any waiting updates and takes over Ark's tools for your edition, so you get the 0.3.9 fixes now and later ones through Ark Update. On KDE, log out and back in afterwards.</p>
       <p class="note"><b>Download slow?</b> GitHub limits the speed of each connection, so a browser download can crawl at under 1 MB/s. A download manager that opens several connections is often 10 to 20 times faster. On Linux, install <code>aria2</code> and run <code>aria2c -x 16 -s 16</code> followed by the download link (right-click Download, copy link). On Windows, use a download manager such as Free Download Manager.</p>
     </div>
   </section>
