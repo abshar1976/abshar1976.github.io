@@ -176,6 +176,28 @@
   .theme p { margin: 0; color: var(--muted); font-size: 15px; }
   .theme .sw { display: flex; gap: 6px; margin-top: 8px; }
   .theme .sw i { width: 22px; height: 22px; border-radius: 50%; border: 1px solid var(--line); }
+  /* Picture viewer: click a screenshot or wallpaper to see it full size */
+  #screenshots figure img, #themes .pair img { cursor: zoom-in; }
+  #screenshots figure img:focus-visible, #themes .pair img:focus-visible { outline: 3px solid var(--teal); outline-offset: -3px; }
+  html:has(.lb[open]) { overflow: hidden; }
+  .lb { margin: 0; padding: 0; border: 0; background: none; color: var(--text); width: 100%; height: 100%; max-width: none; max-height: none; overflow: hidden; }
+  .lb::backdrop { background: rgba(10, 10, 18, .92); }
+  .lb[open] { display: grid; place-items: center; }
+  .lb figure { background: none; border: 0; border-radius: 0; overflow: visible; display: grid; gap: 12px; justify-items: center; padding: 64px 72px 24px; }
+  .lb img { width: auto; max-width: min(1600px, calc(100vw - 144px)); max-height: calc(100vh - 140px); border-radius: 10px; cursor: zoom-out; box-shadow: 0 20px 60px rgba(0, 0, 0, .5); }
+  .lb figcaption { padding: 0; text-align: center; max-width: 70ch; }
+  .lb .n { color: var(--muted); font-size: 13px; margin-left: 8px; }
+  .lb button { position: fixed; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; border: 1px solid var(--line); background: var(--base); color: var(--text); font: inherit; font-size: 24px; line-height: 1; cursor: pointer; }
+  .lb button:hover, .lb button:focus-visible { border-color: var(--teal); color: var(--teal); outline: none; }
+  .lb .x { top: 14px; right: 14px; }
+  .lb .prev { left: 14px; top: 50%; transform: translateY(-50%); }
+  .lb .next { right: 14px; top: 50%; transform: translateY(-50%); }
+  @media (max-width: 640px) {
+    .lb figure { padding: 70px 8px 84px; }
+    .lb img { max-width: calc(100vw - 16px); max-height: calc(100vh - 190px); }
+    .lb .prev, .lb .next { top: auto; bottom: 16px; transform: none; }
+    .lb .prev { left: calc(50% - 58px); } .lb .next { right: calc(50% - 58px); }
+  }
 </style>
 </head>
 <body>
@@ -218,6 +240,7 @@
         <div class="card"><h3>Nine themes on KDE</h3><p>Ark Nord by default, six more colour themes from Mocha Coffee to Cyberpunk, plus Ark Mocha, Ark Dock with a floating dock, and the white Ark Shirayuki. Switch in System Settings &gt; Global Theme.</p></div>
         <div class="card"><h3>Chaotic-AUR ready</h3><p>The Chaotic-AUR repository is enabled out of the box, so prebuilt AUR packages install with plain <code>pacman</code>.</p></div>
         <div class="card"><h3>Ark Update</h3><p>Updates come straight from the CachyOS and Arch repositories. The Ark Update app installs them right away or on the next restart, before the desktop starts, and lets you know when new ones are waiting. Fixes to Ark's own tools and themes arrive the same way, signed, from the Ark Linux repository. <code>sudo pacman -Syu</code> works too.</p></div>
+        <div class="card"><h3>Ark Package Installer</h3><p>An app store on every edition. Browse and search apps from the CachyOS and Arch repositories and install or remove them without a terminal, with pages for the AUR, Flatpak and AppImages when you want them. Based on the CachyOS Package Installer, with its own icon and Ark's colours.</p></div>
         <div class="card"><h3>Its own feel on every desktop</h3><p>See-through panels and docks, and different window animations on each edition: gliding and wobbly windows on KDE, slide-up windows on XFCE, fly-in windows on Cinnamon, bouncy pop-ins on Hyprland.</p></div>
         <div class="card"><h3>Task manager on Ctrl+Shift+Esc</h3><p>Press Ctrl+Shift+Esc on any edition to see what is using your CPU and memory: Mission Center on KDE, XFCE and Cinnamon, btop on Hyprland.</p></div>
       </div>
@@ -263,6 +286,7 @@
         <figure><img src="img/login-hyprland.webp" width="1280" height="800" loading="lazy" alt="Hyprland login screen matching the lock screen: date, a teal and blue clock, the Ark avatar and a password box"><figcaption><b>Hyprland login screen</b> — matches the lock screen, new in 0.3.8</figcaption></figure>
         <figure><img src="img/ark-update.webp" width="1280" height="800" loading="lazy" alt="Ark Update in a terminal listing one update and asking whether to install it now or on the next restart"><figcaption><b>Ark Update</b> — install now or on the next restart, new in 0.3.8</figcaption></figure>
         <figure><img src="img/kde-switcher.webp" width="1280" height="800" loading="lazy" alt="KDE top panel before and after: four flat desktop boxes and a folder network icon, then a row of dots with a teal pill and the wired network icon"><figcaption><b>KDE desktop switcher</b> — dots instead of boxes, and the right network icon, new in 0.3.9</figcaption></figure>
+        <figure><img src="img/package-installer.webp" width="1220" height="762" loading="lazy" alt="Ark Package Installer: a teal and blue Software for Ark Linux banner with a box icon, above audio and browser apps to install"><figcaption><b>Ark Package Installer</b> — browse and install apps, arrives through Ark Update</figcaption></figure>
         <figure><img src="img/lock-cinnamon.webp" width="1280" height="800" loading="lazy" alt="Cinnamon lock screen with a clock, the date, an avatar and a password box"><figcaption><b>Cinnamon lock screen</b> — Linux Mint style, new in 0.3.6</figcaption></figure>
         <figure><img src="img/installer-alongside.webp" width="1280" height="800" loading="lazy" alt="The installer offering to install alongside an existing system"><figcaption><b>Installer</b> — install alongside another system</figcaption></figure>
         <figure><img src="img/installer-installing.webp" width="1280" height="800" loading="lazy" alt="The installer copying the system with a progress bar"><figcaption><b>Installing</b> — progress and slideshow</figcaption></figure>
@@ -339,6 +363,59 @@
   </div>
 </footer>
 
+
+<dialog class="lb" id="lb" aria-label="Picture viewer">
+  <figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure>
+  <button class="prev" type="button" aria-label="Previous picture">&#8249;</button>
+  <button class="next" type="button" aria-label="Next picture">&#8250;</button>
+  <button class="x" type="button" aria-label="Close">&#215;</button>
+</dialog>
+<script>
+// Picture viewer: click (or Enter on) a screenshot or wallpaper to see it full size.
+// Arrow keys or swipes move between pictures; Esc, the close button or a click on the picture closes it.
+(() => {
+  const lb = document.getElementById("lb"), big = document.getElementById("lb-img"), cap = document.getElementById("lb-cap");
+  const pics = [...document.querySelectorAll("#screenshots figure img, #themes .pair img")];
+  if (!pics.length || !lb.showModal) return;
+  let i = 0;
+  const show = (n) => {
+    i = (n + pics.length) % pics.length;
+    const p = pics[i], fc = p.closest("figure")?.querySelector("figcaption");
+    big.src = p.currentSrc || p.src;
+    big.alt = p.alt;
+    if (fc) cap.replaceChildren(...fc.cloneNode(true).childNodes);
+    else cap.textContent = p.alt;
+    const n2 = document.createElement("span");
+    n2.className = "n";
+    n2.textContent = (i + 1) + " / " + pics.length;
+    cap.append(n2);
+    if (!lb.open) lb.showModal();
+  };
+  pics.forEach((p, n) => {
+    p.tabIndex = 0;
+    p.setAttribute("role", "button");
+    p.addEventListener("click", () => show(n));
+    p.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); show(n); } });
+  });
+  lb.querySelector(".prev").addEventListener("click", () => show(i - 1));
+  lb.querySelector(".next").addEventListener("click", () => show(i + 1));
+  lb.querySelector(".x").addEventListener("click", () => lb.close());
+  lb.addEventListener("click", (e) => { if (e.target === lb || e.target === big || e.target.tagName === "FIGURE") lb.close(); });
+  lb.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowLeft") { e.preventDefault(); show(i - 1); }
+    else if (e.key === "ArrowRight") { e.preventDefault(); show(i + 1); }
+  });
+  let x0 = null;
+  lb.addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+  lb.addEventListener("touchend", (e) => {
+    if (x0 === null) return;
+    const dx = e.changedTouches[0].clientX - x0;
+    x0 = null;
+    if (Math.abs(dx) > 50) show(i + (dx < 0 ? 1 : -1));
+  });
+  lb.addEventListener("close", () => big.removeAttribute("src"));
+})();
+</script>
 
 </body>
 </html>
